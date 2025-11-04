@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="png/logo.png">
+    <title>Created by takenncs (Github)</title>
+    <meta name="description" content="takenncs, devs, template ucp for use" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<body class="min-h-screen bg-cover bg-center text-white" style="background-image: linear-gradient(rgba(15,23,42,0.9), rgba(15,23,42,1)), url('png/1.png');" x-data="{ activeTab: 'overview', settingsOpen: false }">
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-server logo-icon"></i>
+                <h1>TEMPLATE</h1>
+            </div>
+            <nav>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Welcome to ---</h1>
+            <p>Your text.</p>
+            <div class="hero-buttons">
+                <a href="File-name - link" class="btn">Join Now</a>
+                <a href="File-name - link" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <script>
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navUl = document.querySelector('nav ul');
+
+        mobileMenu.addEventListener('click', () => {
+            navUl.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
